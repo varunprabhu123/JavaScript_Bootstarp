@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<link rel="stylesheet" type="text/css" href="class4_(21-04-25).css">
+	<script type="text/javascript" src="C:\xampp\htdocs\projects\jquery\scripts\jquery-3.7.1.js"></script>
+</head>
+<body>
+	<script type="text/javascript">
+		$(document).ready(function(){
+		// 	$(".contain1").click(function(){
+		// 		alert($(".contain1").width())
+		// 	})
+			$("#btu").click(function(){
+				$("#btu").css('backgroundColor','red')
+				alert("You Got 20% offer for this product")
+				$("#p1").html("<strong>This Product Is Added In Your Cart</strong>");
+				$("#p1").css("text-decoration", "underline")
+				$("#p1").css("color", "red")
+				$(".contain1").css('height','430px')
+
+			})
+			$("#btu1").click(function(){
+				$("#btu1").css('backgroundColor','red')
+				alert("You Got 30% offer for this product")
+				$("#p2").html("<strong>This Product Is Added In Your Cart</strong>");
+				$("#p2").css("text-decoration", "underline")
+				$("#p2").css("color", "red")
+				$(".contain1").css('height','430px')
+
+			})
+			$("#btu2").click(function(){
+				$("#btu2").css('backgroundColor','red')
+				alert("You Got 10% offer for this product")
+				$("#p3").html("<strong>This Product Is Added In Your Cart</strong>");
+				$("#p3").css("text-decoration", "underline")
+				$("#p3").css("color", "red")
+				$(".contain1").css('height','430px')
+			})
+			$("#btu3").click(function(){
+				$("#btu3").css('backgroundColor','red')
+				alert("You Got 35% offer for this product")
+				$("#p4").html("<strong>This Product Is Added In Your Cart</strong>");
+				$("#p4").css("text-decoration", "underline")
+				$("#p4").css("color", "red")
+				$(".contain1").css('height','430px')			
+			})
+			
+		})
+	</script>
+
+<div class="header">
+	<div class="head1">Our Online Store</div>
+	<div class="head2">
+		<ul>
+			<li>Home</li>
+			<li>New Arrivals</li>
+			<li>Best Sellers</li>
+			<li>Sale</li>
+		</ul>
+	</div>
+</div>
+<div class="container">
+	<div class="contain1">
+		<img src="img1.jpg">
+		<h1>Product 1</h1>
+		<h3>$19.99</h3>
+		<p id="p1"></p>
+		<button id="btu">Add to cart</button>
+	</div>
+	<div class="contain1">
+		<img src="img2.jpg">
+		<h1>Product 2</h1>
+		<h3>$21.99</h3>
+		<p id="p2"></p>
+		<button id="btu1">Add to cart</button>
+	</div>
+	<div class="contain1">
+		<img src="popular-mariott.jpg">
+		<h1>Product 3</h1>
+		<h3>$9.99</h3>
+		<p id="p3"></p>
+		<button id="btu2">Add to cart</button>
+	</div>
+	<div class="contain1">
+		<img src="popular-mont.jpg">
+		<h1>Product 4</h1>
+		<h3>$24.99</h3>
+		<p id="p4"></p>
+		<button id="btu3">Add to cart</button>
+	</div>
+</div>
+<div class="footer">
+	<h2>© 2023 Our Online Store. All rights reserved.</h2>
+</div>	
+</body>
+</html>

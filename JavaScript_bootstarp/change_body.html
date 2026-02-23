@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<link rel="stylesheet" type="text/css" href="css/change_body.css">
+</head>
+<body id="class1">
+	<script type="text/javascript">
+		function change(x){
+			if(x=="R"){class1.style.backgroundColor="red"}
+			if(x=="B"){class1.style.backgroundColor="blue"}
+			if(x=="G"){class1.style.backgroundColor="green"}
+			if(x=="C"){class1.style.backgroundColor="cyan"}
+			if(x=="W"){class1.style.backgroundColor="white"}
+		}
+		function changenormal(){
+			class1.style.backgroundColor="white"
+		}
+	</script>
+<div class="container">
+	<div class="container1" onmousemove="change('R')" onmouseleave="change('W')"></div>
+	<div class="container2" onmousemove="change('B')" onmouseleave="change('W')"></div>
+	<div class="container3" onmousemove="change('G')" onmouseleave="change('W')"></div>
+	<div class="container4" onmousemove="change('C')" onmouseleave="changenormal()"></div>
+</div>
+</body>
+</html>

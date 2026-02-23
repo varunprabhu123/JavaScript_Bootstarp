@@ -1,0 +1,143 @@
+body{
+	margin: 0px;
+	background-color :rgb(244, 248, 251);
+	width: 100%;
+}
+.header{
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	height: 80px;
+	background: black;
+}
+.head1{
+	display: flex;
+	color: white;
+	font-size: 35px;
+	align-items: center;
+	margin-left: 60px;
+	font-weight: bold;
+
+}
+.head2{
+	display: flex;
+	align-items: center;
+}
+.head2 ul{
+	list-style: none;
+	display: flex;
+	justify-content: center;
+	margin: 0px;
+	padding: 0px;
+	color: white;
+	cursor: pointer;
+}
+.head2 ul li{
+	float: left;
+	margin-right: 80px;
+	font-size: larger;
+}
+.container{
+	width: 880px;
+	height: 905px;
+/*	border: 1px solid;*/
+	margin-left: 280px;
+	margin-top: 30px;
+	display: flex;
+	justify-content: space-evenly;
+	flex-wrap: wrap;
+	gap: 35px;
+	margin-bottom: 15px;
+}
+.contain1{
+	width: 400px;
+	height: 400px;
+/*	border: 1px solid;*/
+	background-color: rgb(255, 255, 255);
+	text-align: center;
+	transition: box-shadow 0.5s;
+	box-shadow: 0 0 8px black;
+	
+}
+.contain1:hover{
+	box-shadow:   0 0  30px black;
+}
+.contain1 img{
+	margin-top: 40px;
+    width: 210px;
+    height: 170px
+}
+.contain1 h1{
+	margin-top: 30px;
+	margin-bottom: 0;
+	
+}
+.contain1 h3{
+	color: rgb(0, 123, 255);
+	font-size: 30px;
+	margin-top: 15px;
+	margin-bottom: 13px;
+}
+#btu,#btu1,#btu2,#btu{
+	background-color: rgb(73, 205, 103);
+	color: white;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	padding-left: 17px;
+	padding-right: 17px;
+	border-radius: 10px;
+	transition: background 0.2s;
+}
+#btu:hover{
+	background-color: rgb(47, 165, 74 );
+}
+#btu1{
+	background-color: rgb(73, 205, 103);
+	color: white;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	padding-left: 17px;
+	padding-right: 17px;
+	border-radius: 10px;
+	transition: background 0.2s;
+}
+#btu1:hover{
+	background-color: rgb(47, 165, 74 );
+}
+#btu2{
+	background-color: rgb(73, 205, 103);
+	color: white;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	padding-left: 17px;
+	padding-right: 17px;
+	border-radius: 10px;
+	transition: background 0.2s;
+}
+#btu2:hover{
+	background-color: rgb(47, 165, 74 );
+}
+#btu3{
+	background-color: rgb(73, 205, 103);
+	color: white;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	padding-left: 17px;
+	padding-right: 17px;
+	border-radius: 10px;
+	transition: background 0.2s;
+}
+#btu3:hover{
+	background-color: rgb(47, 165, 74 );
+}
+.footer{
+	width:100% ;
+	height: 53px;
+	background-color: rgb(51, 51, 51);
+}
+.footer h2{
+	color: white;
+	font-size: 20px;
+	text-align: center;
+	padding-top: 15px;
+}

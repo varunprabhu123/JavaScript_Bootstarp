@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<script type="text/javascript" src="scripts/jquery-3.7.1.js"></script>
+</head>
+<body>
+	<style type="text/css">
+		button,input{
+			width: 100px;
+			height: 50px;
+		}
+		.input_txt,.output_txt{
+			width: 200px;
+			height: 20px;
+
+		}
+		.output_div{
+			width: 300px;
+			height: 200px;
+			background: #d1adad;
+		}
+	</style>
+<script type="text/javascript">
+$(document).ready(function(){
+	
+	$("h1").click(function(){
+		$(this).hide();
+	})
+
+	$("#click_btn").mouseenter(function(){
+		$("img").hide()
+	})
+	$("#click_btn").mouseleave(function(){
+		$("img").show()
+	})
+
+	$(".fade_btn").click(function(){
+		$("img").fadeOut()
+	})
+
+	$(".fade_btn2").click(function(){
+		$("img").fadeIn()
+	})
+	$(".fade_btn3").click(function(){
+		$("img").fadeToggle('3000')
+	})
+
+	$(".fade_btn4").click(function(){
+		$("img").fadeTo(4000,0.1)
+	})
+
+
+
+
+
+})
+</script>
+
+<p id="text" onclick="hide_element()">Click to hide</p>
+
+<script type="text/javascript">
+function hide_element(){document.getElementById('text').style.display="none";}
+</script><h1>Click to hide</h1>
+
+
+<button id="click_btn"> Mouse Move to show</button><br/>
+<br>
+<input type="button" name="" value="Hide" class="fade_btn"> 
+<input type="button" name="" value="Show" class="fade_btn2"> 
+<input type="button" name="" value="Hide/Show" class="fade_btn3"> 
+<input type="button" name="" value="Hide" class="fade_btn4"> 
+<br>
+<img src="images/1.jpg"><br>
+
+
+<input type="button" name="" class="click_btn_new" value="Show Text">
+<input type="text" name="" class="input_txt" placeholder="Input text">
+<input type="text" name="" class="output_txt" placeholder="Output Text">
+<div class="output_div"></div>
+<p class="output_p">TEST</p><br><br><br><br><br>
+<script type="text/javascript">
+	
+$(document).ready(function(){
+	$(".click_btn_new").click(function(){
+		txt_val=$(".input_txt").val();
+		$(".output_txt").val(txt_val);
+		$(".output_div").html(txt_val);
+		$(".output_p").html(txt_val);
+	})
+
+})
+	
+</script>
+
+
+</body>
+</html>

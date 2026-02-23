@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<script type="text/javascript" src="scripts/jquery-3.7.1.js"></script>
+</head>
+<body>
+	<style type="text/css">
+		#img1,#img2{
+			width: 30px;
+			height: 21px;
+			cursor: pointer;
+		}
+		#img1{
+			margin-left: 50px;
+		}
+		#order1{
+			    display: grid;
+			    gap: 10px;
+		}
+		span{
+			font-size: 25px;
+		}
+	</style>
+	<script type="text/javascript">
+		$(document).ready(function() {
+			$("#btn1").click(function() {
+				var txt=$("#text1").val()
+				var final_txt='<li><span>'+txt+'</span><img id="img1" src="images/accept_icon.png"><img id="img2"src="images/trash_icon.png"></li>'
+				$("#order1").append(final_txt)
+				$("#text1").val("")
+			})
+			 $("#order1").on("click","#img1",function(){
+			 	$(this).closest("li").css({
+			 		"text-decoration" :"line-through",
+			 		"color":"grey","font-size": "25px"	});
+		
+			 })
+			 $("#order1").on("click","#img2",function() {
+				alert("this item will be remove")
+				$(this).closest("li").remove();
+			})
+			
+		})
+	</script>
+<input type="text" name="" id="text1" placeholder="enter your list">
+<input type="button" name="" id="btn1" value="Add">
+<ul id="order1"></ul>
+<!-- <p style="text-decoration: line-through;font-size:20px ;">paragraph</p> -->
+</body>
+</html>
